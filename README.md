@@ -1,1 +1,2 @@
 # VERNIER
+This repository provides the VERNIER reference implementation and experiment harness for the paper Deterministic Directional Bounds for Verification-Optimal Maximum Inner Product Search. VERNIER addresses Exact maximum inner product search (MIPS) with deterministic directional bounds, projecting each object onto a data-dependent subspace and storing an exact residual norm. The codebase includes index construction, query processing, the NormRank-Scan baseline, the quantized descriptor mode, and the reproduction scripts for the paper.
